@@ -1,0 +1,7 @@
+<h2>Edit Student</h2>
+
+<form action="/update/<%= student._id %>?_method=PUT" method="POST">
+    <input name="name" value="<%= student.name %>"><br>
+    <input name="email" value="<%= student.email %>"><br>
+    <button>Update</button>
+</form>

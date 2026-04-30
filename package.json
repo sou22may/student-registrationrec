@@ -1,0 +1,25 @@
+{
+"name": "student-registration",
+"version": "1.0.0",
+"description": "Student Registration System with Validation (Node.js + Express + MongoDB)",
+"main": "app.js",
+"scripts": {
+"start": "node app.js",
+"dev": "nodemon app.js"
+
+},
+"keywords": ["nodejs", "express", "mongodb", "crud", "student"],
+"author": "Soumay Singh Rajput",
+"license": "ISC",
+"type": "commonjs",
+"dependencies": {
+"body-parser": "^2.2.2",
+"ejs": "^5.0.2",
+"express": "^4.19.2",
+"method-override": "^3.0.0",
+"mongoose": "^8.5.0"
+},
+"devDependencies": {
+"nodemon": "^3.1.14"
+}
+}

@@ -1,0 +1,23 @@
+<h2>All Students</h2>
+
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Action</th>
+</tr>
+
+<% students.forEach(s => { %>
+<tr>
+    <td><%= s.name %></td>
+    <td><%= s.email %></td>
+    <td>
+        <a href="/edit/<%= s._id %>">Edit</a>
+
+        <form action="/delete/<%= s._id %>?_method=DELETE" method="POST">
+            <button>Delete</button>
+        </form>
+    </td>
+</tr>
+<% }) %>
+</table>
